@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Demon Portals
+## Notes: Tracks open Demon Portals and points an arrow at the closest one. Standalone extract from EbonAPI-AutoCallboard.
+## Author: Extracted from work by Disarray / Siphelis (see LICENSE.txt)
+## OptionalDeps: ProjectEbonhold
+## SavedVariables: DemonPortalsDB
+
+Transport.lua
+Position.lua
+Portals.lua
+Arrow.lua
